@@ -1,0 +1,56 @@
+Guardia_Rev — licence
+Copyright (c) 2026 Titan_gp1
+
+Guardia_Rev est un site d'étudiant NON OFFICIEL. Il n'est ni édité, ni validé, ni rattaché
+d'aucune façon à Guardia Cybersecurity School, à Quest Education Group ou à leurs intervenants.
+
+Le dépôt contient deux types d'éléments, sous deux licences différentes.
+
+
+1. LE CODE — licence MIT
+
+Concerne : les fichiers HTML, CSS et JavaScript du site (assets/*.js, assets/*.css, pages *.html),
+les scripts du dossier tools/ et les règles du dossier firebase/.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software
+and associated documentation files (the "Software"), to deal in the Software without
+restriction, including without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the
+Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or
+substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+2. LE CONTENU DE RÉVISION — Creative Commons BY-NC-SA 4.0
+
+Concerne : les cours, cartes, questions de QCM, exercices et corrigés rédigés pour Guardia_Rev
+(assets/data/*.js).
+
+Licence Creative Commons Attribution - Pas d'Utilisation Commerciale - Partage dans les Mêmes
+Conditions 4.0 International : https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr
+
+Vous pouvez copier, partager et adapter ce contenu, à condition de :
+- citer Guardia_Rev et Titan_gp1 et indiquer si des modifications ont été faites ;
+- ne pas en faire un usage commercial ;
+- partager vos adaptations sous la même licence.
+
+
+3. CE QUI N'EST PAS COUVERT PAR CES LICENCES
+
+- Le nom de Guardia Cybersecurity School appartient à l'école. Il est cité uniquement pour
+  indiquer pour quelle formation le site est fait ; le site n'utilise pas le logo de l'école.
+- Les supports de cours, cahiers des charges, sujets d'examen et documents de l'école ou des
+  intervenants restent la propriété de leurs auteurs. Le site les cite comme sources
+  (page Fiabilité) et en reformule les notions pour réviser ; il ne les redistribue pas.
+- Les polices (Rethink Sans, JetBrains Mono : SIL Open Font License, hébergées dans assets/fonts/) et les icônes
+  (Lucide : licence ISC) gardent leurs propres licences.
+
+Le contenu est fourni sans garantie d'exactitude. En cas de doute, le support et la parole de
+l'intervenant font foi.
