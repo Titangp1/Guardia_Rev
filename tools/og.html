@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<!-- Source de assets/og.png (aperçu Discord, 1200×630), dans le style du site (v9). Sans le logo de l'école.
+     Rendu, depuis la racine du dépôt :
+     chrome --headless=new --hide-scrollbars --window-size=1200,630 --virtual-time-budget=6000 --screenshot=assets/og.png tools/og.html -->
+<link href="../assets/fonts.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1200px;height:630px;overflow:hidden}
+body{background:#070707;color:#fff;font-family:"Rethink Sans",sans-serif;position:relative}
+/* fond : halo lie-de-vin et arcs lumineux rouge / or */
+.bg{position:absolute;inset:0;background:radial-gradient(70% 80% at 100% 110%,rgba(42,3,12,1),transparent 70%),radial-gradient(45% 60% at 85% 20%,rgba(255,0,61,.16),transparent 70%)}
+.arc{position:absolute;border-radius:50%;border:2px solid transparent}
+.a1{width:1500px;height:1500px;right:-980px;top:-980px;border-color:rgba(255,255,255,.45) transparent transparent rgba(255,0,61,.8);transform:rotate(20deg);box-shadow:inset 18px 0 60px -20px rgba(255,0,61,.45)}
+.a2{width:1150px;height:1150px;right:-760px;top:-700px;border-color:transparent transparent rgba(201,161,90,.6) rgba(255,255,255,.3);transform:rotate(-8deg)}
+.wrap{position:absolute;left:72px;top:62px;right:420px}
+.eye{display:flex;align-items:center;gap:14px;font-size:17px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#ff4d76}
+.eye i{width:34px;height:34px;border-radius:50%;background:rgba(255,0,61,.16) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff003d' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 7l10 10M17 8v9H8'/%3E%3C/svg%3E") center/16px no-repeat}
+h1{font-size:118px;font-weight:800;line-height:.95;letter-spacing:-.045em;margin-top:30px;white-space:nowrap}
+h1 b{display:inline-block;width:26px;height:26px;border-radius:50%;border:6px solid #e0002f;margin-left:6px}
+p{font-size:27px;font-weight:600;line-height:1.35;color:rgba(255,255,255,.9);margin-top:26px;max-width:27ch}
+p em{font-style:normal;color:#ff003d}
+.school{position:absolute;right:92px;top:120px;width:250px;display:grid;justify-items:center;gap:20px}
+.school .mark{width:170px;height:170px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 0 80px -10px rgba(255,0,61,.55)}
+.school .mark svg{width:58%;height:58%}
+.school b{font-size:52px;font-weight:800;letter-spacing:-.02em;line-height:1}
+.school span{display:flex;align-items:center;gap:12px;font-size:16px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.9);white-space:nowrap}
+.school span::before,.school span::after{content:"";width:26px;height:2px;background:#e0002f}
+.band{position:absolute;left:72px;right:72px;bottom:46px;display:flex;gap:12px}
+.band div{display:flex;align-items:baseline;gap:8px;padding:14px 22px;border-radius:999px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);font-size:20px;font-weight:600;color:rgba(255,255,255,.85);white-space:nowrap}
+.band strong{font-size:24px;font-weight:800;color:#c9a15a}
+</style></head>
+<body>
+<div class="bg"></div><div class="arc a1"></div><div class="arc a2"></div>
+<div class="wrap">
+  <div class="eye"><i></i>GCS1 · Guardia Cybersecurity School</div>
+  <h1>Guardia_Rev<b></b></h1>
+  <p>Le site pour <em>réviser</em> les partiels&nbsp;: cours, QCM corrigés, cartes et partiels blancs.</p>
+</div>
+<div class="school"><div class="mark"><svg viewBox="8 8 32 32"><path d="M33.2 14.8A13 13 0 1 0 37 24H29.5" fill="none" stroke="#070707" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><b>GCS1</b><span>Site révisions</span></div>
+<div class="band">
+  <div><strong>9</strong>matières</div>
+  <div><strong>108</strong>sections de cours</div>
+  <div><strong>363</strong>QCM</div>
+  <div><strong>386</strong>cartes</div>
+  <div>Agenda · Défis</div>
+</div>
+</body></html>

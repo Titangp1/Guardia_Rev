@@ -1,0 +1,6 @@
+# Une faille sur Guardia_Rev ? Merci de la signaler sans l'exploiter.
+Contact: mailto:tgagnepain@guardiaschool.fr
+Expires: 2027-11-30T00:00:00.000Z
+Preferred-Languages: fr, en
+Canonical: https://guardiarev.space/.well-known/security.txt
+Policy: https://guardiarev.space/cgu.html

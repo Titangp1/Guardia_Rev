@@ -1,0 +1,3 @@
+# Guardia_Rev : site réservé aux étudiants, rien à indexer.
+User-agent: *
+Disallow: /
